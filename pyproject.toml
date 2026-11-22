@@ -5,6 +5,7 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.162.7",
     "pydantic>=2.14.3",
+    "requests>=2.34.2",
 ]
 
 [tool.fastapi]
