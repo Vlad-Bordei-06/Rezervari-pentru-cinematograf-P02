@@ -1,4 +1,5 @@
 # fisieru asta e mai mult de test, codu care se ocupa de frontend o sa fie intr-un fisier /frontend
+# tkinter pt gui?
 
 from backend.APIHandler import APIHandler
 
