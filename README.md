@@ -1,3 +1,5 @@
+asta e tot vaibcoat trebuie sa ne uitam prin el
+
 # Rezervari pentru cinematograf P02
 
 ## Baza de date si integrarea API

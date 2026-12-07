@@ -15,10 +15,6 @@ from pydantic import BaseModel  # Folosim Pydantic pentru modelele de date neces
 from contextlib import asynccontextmanager
 from backend import database as db
 
-# lista asta trebuie eventual inlocuita cu intrarile dintr-o baza de date
-# la fel, inlocuit de o baza de date
-# scaune[2][3] = scaunul de pe randul 2 cu numarul 3
-
 class CerereRezervare(BaseModel): # baza cererii de rezervare trimise catre API
     id_proiectie: int
     rand: int
@@ -90,7 +86,6 @@ def initiaza_rezervare(cerere_rezervare: CerereRezervare):
     if id_rezervare == 0: # daca scaunul este rezervat, returneaza o rezervare cu ID-ul 0 (rezervare esuata)
         return rezervare
 
-    # todo: cand baza de date e gata, stocheaza rezervarile in baza de date
     rezervare.update(id = id_rezervare, proiectie = cerere_rezervare.id_proiectie, rand = cerere_rezervare.rand, numar = cerere_rezervare.numar)
 
     return rezervare
